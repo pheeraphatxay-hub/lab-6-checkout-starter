@@ -78,7 +78,7 @@ function OrderSummary({ order, onBackToShop }) {
             : "ສົ່ງໄປທີ່ບ້ານ"}
         </dd>
         <dt>ວິທີຊຳລະ</dt>
-        <dd>{order.customer.payment === "ສົດ" ? "ສົດ" : "ໂອນ"}</dd>
+        <dd>{order.customer.payment === "ສົດ" ? "ເງິນສົດ" : "ເງິນໂອນ"}</dd>
         {order.customer.note && (
           <>
           <dt>ໝາຍເຫດ</dt>
